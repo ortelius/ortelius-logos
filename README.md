@@ -1,4 +1,3 @@
-# Ortelius-Logos
 # Ortelius Logos and Brand Assets
 
 Welcome to the Ortelius logo and brand assets repository. This repository provides a centralized location for Ortelius logos for use by community members, contributors, partners, and organizations promoting the Ortelius open-source project.
